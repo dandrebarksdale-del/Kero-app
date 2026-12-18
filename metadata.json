@@ -1,0 +1,6 @@
+{
+  "name": "Kero",
+  "description": "Interactive pet, mini-games, and creative animation universe of Kero and friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
